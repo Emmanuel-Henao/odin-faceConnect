@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style/style_inicio.css">
+    <title>INICIO</title>
+</head>
+<body>
+
+    <header class="header">
+        <div>I</div>
+        <div>N</div>
+        <div>I</div>
+        <div>C</div>
+        <div>I</div>
+        <div>O</div>
+    </header>
+    <main>
+            <% if (mensaje) {%>
+                <div class="notificacion">
+                    <%= mensaje %>
+                </div>
+        <% } %>
+        <form action="/" method="POST">
+            <input type="text" name="nombre" placeholder="Usuario" required>
+            <input type="password" name="password" placeholder="Contraseña" required>
+            <button>Ingresar!</button>
+        </form>
+        <p>Si aun no tienes una cuenta, la puedes crear desde aqui <a href="/registro">crear!</a>.</p>
+    </main>
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style/style_editor.css">
+    <title>Editor De Perfil</title>
+</head>
+<body>
+    <header>
+        <h1>Perfil</h1>
+    </header>
+    <main>
+        <label for="fileInput">
+            <img src="<%= user.avatar %>" alt="avatar" id="avatar">
+        </label>
+        <form action="/editor" method="POST" enctype="multipart/form-data">
+            <input type="text" name="usuario" id="usuario" value="<%= user.usuario %>" required>
+            <input  type="file" name="avatar"  id="fileInput" style="display: none;" onchange="añadirImagen(this)">
+            <button type="submit">Cambiar Avatar</button>
+        </form>
+    </main>
+
+    <script src="/script/script_editor.js"></script>
+</body>
+</html>

@@ -1,0 +1,182 @@
+:root {
+    --colo-principal:        rgb(167, 0, 0);
+    --color-secundario:      rgba(150, 149, 149, 0.668);
+    --color-terciario:       rgba(245, 245, 245, 0.647);
+    --color-text-pricipal:   rgb(58, 57, 57);
+    --color-text-secundario: rgba(0, 0, 0, 0.441);
+    --text-fuente:         'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    --color-sombreado:       rgba(0, 0, 0, 0.176); 
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    background: black;
+}
+
+.encabesado {
+background: transparent;
+max-width: 90%;
+height: 27rem;
+box-shadow: 2px 2px 5px var(--color-sombreado);
+border: solid 1px var(--color-text-pricipal);
+border-radius: 10px;
+}
+
+.btn_inicio{
+    margin: 5px 30px 5px 5px;
+    padding: 3px;
+    color: var(--color-terciario);
+    font-size: 1.4em;
+    text-decoration: none;
+    font-family: var(--text-fuente);
+    border: solid 1px var(--color-terciario);
+    border-radius: 5px;
+}
+
+.btn_inicio:active {
+    font-size: 1.35em;
+    border: solid 0.9px whitesmoke;
+    color: whitesmoke;
+}
+
+.form_text {
+    display: flex;
+    flex-direction: column;
+}
+
+.frase {
+    border-radius: 10px;
+    height: 20rem;
+    font-size: 2em;
+    color: var(--color-text-secundario);
+    text-shadow: 1px 1px 1px rgba(0, 0, 0, 0.112);
+    font-family: var(--text-fuente);
+    resize: none;
+    overflow: auto;
+}
+
+.btn_frase {
+    height: 2.79rem;
+    border: none;
+    background-color: transparent;
+    font-size: 1em;
+    color: var(--color-text-pricipal);
+}
+
+.btn_frase:active {
+    color: whitesmoke;
+    transform: scale(0.95);
+}
+
+.limpiar_entrada button {
+    margin: 0 0 0 10px;
+    display: block;
+    border: solid 1px var(--color-text-pricipal);
+    background: transparent;
+    color: var(--color-text-pricipal);
+    padding: 3px 6px 3px 6px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.limpiar_entrada:active{
+    transform: scale(0.98);
+}
+
+svg {
+    fill: var(--colo-principal);
+    width: 5rem;
+    height: 3rem;
+    border: solid 1px var(--color-terciario);
+    padding: 1px;
+    margin: 1.5rem 0 0 0;
+    border-radius: 2px;
+    cursor: pointer;
+}
+svg:active {
+    transform: scale(0.94);
+}
+svg:hover {
+    animation: colorSvg 3s infinite alternate;
+}
+
+@keyframes colorSvg {
+    0% {
+        fill: blue;
+        border: solid 1px rgba(0, 0, 255, 0.503);
+    }
+    100% {
+        fill: rgba(0, 0, 255, 0.159);
+        border: solid 1px rgba(0, 0, 255, 0.159);
+    }
+}
+
+.imagen {
+    width: 100%;
+    height: 95%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.vista_imagen {
+    width: 36%;
+    height: auto;
+    border: solid 1px var(--color-secundario);
+    text-shadow: 2px 2px 5px var(--color-sombreado);
+}
+.form_img {
+    display: flex;
+    justify-content: space-around;
+}
+
+.entrada_img {
+    color: var(--color-text-secundario);
+    display: none;
+}
+
+.btn_img {
+    background: transparent;
+    border: solid 1px var(--colo-principal);
+    border-radius: 5px;
+    font-family: var(--text-fuente);
+    color: var(--colo-principal);
+    font-size: 1em;
+    width: 10rem;
+    cursor: pointer;
+    margin: 0 0 20px 0;
+}
+
+.btn_img:active {
+    transform: scale(0.95);
+}
+
+
+@media(max-width: 580px) {
+    .frase {
+        font-size: 1.2em;
+        height: 15rem;        
+    }
+
+    svg {
+    width: 3rem;
+    height: 2rem;
+    }
+
+    .limpiar_entrada button {
+        font-size: 0.5em;
+    }
+
+    .encabesado {
+        height: 20rem;
+    }
+
+    .btn_inicio {
+        font-size: 0.8rem;
+    }
+
+    .btn_file {
+        display: flex;
+        justify-content: center;
+    }
+}
